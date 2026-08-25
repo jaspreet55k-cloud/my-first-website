@@ -1,0 +1,20 @@
+body {
+    background-color: rgb(247, 212, 241);
+    font-family: Arial;
+}
+h1{
+    color: rgb(128, 19, 183);
+}
+h2{
+    color:rgb(207, 59, 202);
+}
+p{
+    font-size: 18px;
+}
+h1 {
+    color: rgb(128, 19, 183);
+
+    border: 2px solid rgba(16, 1, 1, 0.837);
+    padding: 10px;
+    margin: 20px;
+}
